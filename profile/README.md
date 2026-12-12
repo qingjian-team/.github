@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="qingjian-mark.png" alt="青简竹简图标" width="72">
+  <img src="qingjian-mark.svg" alt="青简图标" width="88">
 </p>
 
 <h1 align="center">青简 Qingjian</h1>
 
-<p align="center"><strong>好好输入，顺便多认识一个词。</strong></p>
+<p align="center"><strong>本地智能，精准成句。</strong></p>
 
 <p align="center">
   <a href="https://qingjian.app">官网</a> ·
@@ -13,46 +13,49 @@
   <a href="https://github.com/qingjian-team/qingjian/issues/new/choose">反馈</a>
 </p>
 
-青简是一款输入法。像平常一样输入拼音、选择候选、写完整句；候选旁的一条译词，让语言学习自然发生在日常输入里。译词是辅助信息，输入始终是主体。
+青简是一款开源、跨平台的智能拼音输入法。整句、纠错与学习都在你的设备上完成，没有账号，不上传你的输入。
 
-```text
-1  开发        development
-2  编程        programming
-3  架构        architecture
-```
+- **端侧整句模型**：知意与含章·通变全程离线运行，结合上文挑首选、按拼音生成整句。
+- **整句与纠错**：整句输入、简拼、拼写纠错与模糊音。
+- **多种打法**：全拼、九套双拼、大千注音、五笔与辅码。
+- **记住你的习惯**：选过的词、自己造的词与常用搭配会排到前面。
+- **电脑与手机互传**：同一网络的设备之间同步剪贴板，不经过服务器。
+- **候选旁的译词**：可选英语、日语、西班牙语、越南语或德语，也可以不显示。
 
-学习语言可选英语、日语或西班牙语，一次只显示一种，也可以关闭译词。整句输入、简拼、拼写纠错、双拼、五笔和本地整句模型，都是为了先把字打好。
+## 下载
 
-## 下载与使用
-
-- **macOS、Windows**：已有可下载安装的测试版；从[下载页](https://qingjian.app/download)选择安装包，按[安装说明](https://qingjian.app/docs/getting-started/install)开始使用。
-- **Linux**：已有 Fcitx5 版本，使用系统默认候选面板，目前需要手动启动后台服务。见 [Linux 使用说明](https://qingjian.app/docs/getting-started/linux)。
-
-按键、设置、译词与数据位置都在[使用文档](https://qingjian.app/docs)。
+| 平台 | 安装 |
+|---|---|
+| macOS 13+、Windows 10 / 11 | [下载安装包](https://qingjian.app/download) |
+| Linux | deb / rpm 包、AppImage 或源码安装，见 [Linux](https://qingjian.app/docs/platforms/linux) |
+| Android 8.0+ | 预览版，APK 在 [GitHub Releases](https://github.com/qingjian-team/qingjian/releases/latest) |
 
 ## 数据与隐私
 
-拼音转换、词库查询、本地模型、输入习惯学习和输入量统计都在设备上完成；青简不需要账号，也不上传本地统计。输入日志只保存在本机，可在设置中关闭或清空。检查更新会向官网请求版本列表，也可以关闭。
-
-可选的云联想默认关闭。开启后，青简会将当前输入及附近文字直接发送给用户自行填写的 AI 服务商，请求不经过青简的服务器。详见[数据与日志](https://qingjian.app/docs/help/data-and-logs)。
+无需账号，无统计上报，没有自己的服务器。拼音转换、词库、本地模型与输入习惯的学习都在本机完成。AI 服务缺省关闭；开启后，青简把当前输入和附近的文字直接发给你自行填写的服务商，不经过青简。详见[隐私](https://qingjian.app/docs/help/privacy)。
 
 ## 项目仓库
 
 | 仓库 | 内容 |
 |---|---|
-| [`qingjian`](https://github.com/qingjian-team/qingjian) | 输入法源码、用户文档与开发文档；代码采用 GPL-3.0-or-later 许可 |
+| [`qingjian`](https://github.com/qingjian-team/qingjian) | 输入法源码、用户文档与开发文档，GPL-3.0-or-later |
+| [`qingjian-dicts`](https://github.com/qingjian-team/qingjian-dicts) | 词库：基础词库、领域词库与多语言释义表，CC BY-SA 4.0 |
+| [`qingjian-themes`](https://github.com/qingjian-team/qingjian-themes) | 候选窗口主题合集 |
+| [`qingjian-models`](https://github.com/qingjian-team/qingjian-models) | 本地模型：含章与知意 |
+| [`qingjian-clipboard`](https://github.com/qingjian-team/qingjian-clipboard) | 青简剪贴板的安装包与反馈 |
 | [`qingjian-web`](https://github.com/qingjian-team/qingjian-web) | [qingjian.app](https://qingjian.app) 官网源码 |
-| [`.github`](https://github.com/qingjian-team/.github) | 当前组织主页 |
 
 ---
 
 <details>
 <summary>English</summary>
 
-Qingjian is an input method that puts a small translation beside each candidate while you type. Choose English, Japanese, or Spanish as your learning language, or turn translations off. Sentence conversion, typo correction, shuangpin, Wubi, and a local sentence model support everyday typing.
+**Local intelligence. Precise sentences.**
 
-Test builds are available for macOS and Windows. A Linux Fcitx5 version is also available; it currently uses the default candidate panel and requires the background service to be started manually. [Download Qingjian](https://qingjian.app/download) or read the [user guide](https://qingjian.app/docs).
+Qingjian is an open-source, cross-platform smart pinyin input method. Sentences, corrections and learning all happen on your device: no account, and your typing is never uploaded.
 
-Local conversion and usage statistics stay on your device. There is no account or telemetry upload. Optional cloud suggestions are off by default; when enabled, your current input and nearby text go directly to the AI provider you configure. The source code is available in [`qingjian`](https://github.com/qingjian-team/qingjian) under GPL-3.0-or-later.
+It runs two on-device sentence models (Zhiyi and Hanzhang Tongbian), supports full pinyin, nine shuangpin layouts, Dachen zhuyin, Wubi and auxiliary codes, learns your habits locally, syncs the clipboard between devices on the same network, and can show a translation beside each candidate in English, Japanese, Spanish, Vietnamese or German.
+
+Available for macOS 13+, Windows 10 / 11 and Linux, with an Android preview. [Download Qingjian](https://qingjian.app/download) or read the [user guide](https://qingjian.app/docs). The source code is in [`qingjian`](https://github.com/qingjian-team/qingjian) under GPL-3.0-or-later.
 
 </details>
