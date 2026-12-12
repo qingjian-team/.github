@@ -15,7 +15,7 @@
 
 青简是一款开源、跨平台的智能拼音输入法。整句、纠错与学习都在你的设备上完成，没有账号，不上传你的输入。
 
-- **端侧整句模型**：知意与含章·通变全程离线运行，结合上文挑首选、按拼音生成整句。
+- **端侧整句模型**：[知意](https://github.com/dd1000001000/zhiyi_ime)（由知意输入法作者训练并授权）与含章·通变全程离线运行，结合上文挑首选、按拼音生成整句。
 - **整句与纠错**：整句输入、简拼、拼写纠错与模糊音。
 - **多种打法**：全拼、九套双拼、大千注音、五笔与辅码。
 - **记住你的习惯**：选过的词、自己造的词与常用搭配会排到前面。
@@ -54,7 +54,7 @@
 
 Qingjian is an open-source, cross-platform smart pinyin input method. Sentences, corrections and learning all happen on your device: no account, and your typing is never uploaded.
 
-It runs two on-device sentence models (Zhiyi and Hanzhang Tongbian), supports full pinyin, nine shuangpin layouts, Dachen zhuyin, Wubi and auxiliary codes, learns your habits locally, syncs the clipboard between devices on the same network, and can show a translation beside each candidate in English, Japanese, Spanish, Vietnamese or German.
+It runs two on-device sentence models: Zhiyi, trained and licensed by the author of [Zhiyi IME](https://github.com/dd1000001000/zhiyi_ime), and Hanzhang Tongbian, trained by Qingjian. It supports full pinyin, nine shuangpin layouts, Dachen zhuyin, Wubi and auxiliary codes, learns your habits locally, syncs the clipboard between devices on the same network, and can show a translation beside each candidate in English, Japanese, Spanish, Vietnamese or German.
 
 Available for macOS 13+, Windows 10 / 11 and Linux, with an Android preview. [Download Qingjian](https://qingjian.app/download) or read the [user guide](https://qingjian.app/docs). The source code is in [`qingjian`](https://github.com/qingjian-team/qingjian) under GPL-3.0-or-later.
 
